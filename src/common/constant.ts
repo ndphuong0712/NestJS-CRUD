@@ -1,0 +1,1 @@
+export const APP_GUARD_METADATA_KEY = 'APP_GUARD'
